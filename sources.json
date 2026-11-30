@@ -498,5 +498,15 @@
     "collectMethod": "ai-webfetch",
     "status": "active",
     "addedAt": "2026-11-26"
+  },
+  {
+    "id": "s-cand-67645196",
+    "type": "url",
+    "value": "https://premium.gamepedia.jp/pokeca/archives/23226",
+    "note": "ゲームペディア ポケカ30周年 抽選・予約情報",
+    "addedAt": "2026-11-30",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
   }
 ]

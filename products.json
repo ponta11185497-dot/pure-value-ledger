@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T09:00:00Z",
+  "generatedAt": "2026-11-30T05:00:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-11-29T09:35:29.987Z"
+          "fetchedAt": "2026-11-30T04:44:34.887Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-11-29T09:35:29.987Z"
+          "fetchedAt": "2026-11-30T04:44:34.887Z"
         }
       },
       "anaMiles": {
@@ -118,7 +118,7 @@
         "source": null
       },
       "officialUrl": "https://www.pokemon-card.com/",
-      "status": "本日締切",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-11-29T09:35:29.987Z"
+          "fetchedAt": "2026-11-30T04:44:34.887Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-11-29T09:35:29.987Z"
+          "fetchedAt": "2026-11-30T04:44:34.887Z"
         }
       },
       "anaMiles": {
@@ -262,7 +262,7 @@
         "source": null
       },
       "officialUrl": "https://nyuka-now.com/archives/2459",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -381,7 +381,7 @@
         "source": null
       },
       "officialUrl": "https://nyuka-now.com/archives/2459",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [],
       "firstSeenAt": "2026-11-26T06:00:00Z",
       "lastSeenAt": "2026-11-26T07:00:00Z",
@@ -475,7 +475,7 @@
         "source": null
       },
       "officialUrl": "https://nyuka-now.com/archives/2459",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [],
       "firstSeenAt": "2026-11-26T06:00:00Z",
       "lastSeenAt": "2026-11-26T07:00:00Z",
@@ -3770,7 +3770,7 @@
         "source": null
       },
       "officialUrl": "https://nyuka-now.com/archives/97393",
-      "status": "本日締切",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -4125,6 +4125,214 @@
         "status": "not_found",
         "note": "専門買取業者の買取価格・成約実績は確認できず。PRICE BASEの最新取引相場8,200円(2026-11)を第三者集計のためestimatedで記録"
       }
+    },
+    {
+      "id": "suntory-yamazaki-12-amazon",
+      "name": "サントリーウイスキー 山崎12年 700mL(Amazon抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "category": "ウイスキー",
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 17600,
+        "source": {
+          "siteName": "グルメWatch",
+          "url": "https://gourmet.watch.impress.co.jp/",
+          "fetchedAt": "2026-11-30T05:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 264,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-11-30T04:44:34.887Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://gourmet.watch.impress.co.jp/",
+      "status": "unknown",
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "field": "purchasePrice",
+          "value": 17600,
+          "source": {
+            "siteName": "グルメWatch",
+            "url": "https://gourmet.watch.impress.co.jp/",
+            "fetchedAt": "2026-11-30T05:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-11-30T05:00:00Z",
+      "lastSeenAt": "2026-11-30T05:00:00Z"
+    },
+    {
+      "id": "suntory-hibiki-21-amazon",
+      "name": "サントリーウイスキー 響21年 700mL(Amazon抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "category": "ウイスキー",
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 67100,
+        "source": {
+          "siteName": "グルメWatch",
+          "url": "https://gourmet.watch.impress.co.jp/",
+          "fetchedAt": "2026-11-30T05:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 1006,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-11-30T04:44:34.887Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://gourmet.watch.impress.co.jp/",
+      "status": "unknown",
+      "priceHistory": [
+        {
+          "date": "2026-11-30",
+          "field": "purchasePrice",
+          "value": 67100,
+          "source": {
+            "siteName": "グルメWatch",
+            "url": "https://gourmet.watch.impress.co.jp/",
+            "fetchedAt": "2026-11-30T05:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-11-30T05:00:00Z",
+      "lastSeenAt": "2026-11-30T05:00:00Z"
     }
   ]
 }
