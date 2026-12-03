@@ -508,5 +508,15 @@
     "collectMethod": "ai-webfetch",
     "status": "candidate",
     "role": "discovery"
+  },
+  {
+    "id": "cand-news",
+    "type": "url",
+    "value": "https://www.pokemoncenter-online.com/news/",
+    "note": "ポケモンセンターオンライン お知らせ(抽選告知)",
+    "addedAt": "2026-12-03",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
   }
 ]
