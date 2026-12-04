@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.042Z"
+          "fetchedAt": "2026-12-04T13:30:56.404Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.042Z"
+          "fetchedAt": "2026-12-04T13:30:56.404Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.042Z"
+          "fetchedAt": "2026-12-04T13:30:56.405Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.042Z"
+          "fetchedAt": "2026-12-04T13:30:56.405Z"
         }
       },
       "anaMiles": {
@@ -387,9 +387,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "トレカ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-27T00:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "ゆうゆう亭に買取ページはあるが検索結果に価格数値なし。値は変更せず"
+        "note": "price-baseの相場11,000円(2026-12)は「エーフィ・ブラッキー」の別商品で、本商品(イーブイ/ブラッキー)との同一性が確認できないため不採用。値は変更せず"
       }
     },
     {
@@ -481,9 +481,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "トレカ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "検索回数制限のため専門買取業者・成約実績を確認できず(未調査寄り)。値は変更せず"
+        "note": "カードラッシュ/駿河屋/price-baseを検索したが、本商品の買取価格・成約実績は確認できず(別商品のBOXページのみ)。値は変更せず"
       }
     },
     {
@@ -703,9 +703,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "スニーカー",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "Rockstar Games × Travis Scott AF1 Lowの買取/落札実績は検索で確認できず"
+        "note": "型番JJ7602-100で検索したが、Rockstar Games版の買取/成約実績は確認できず(AF100等の別モデルのみ)。値は変更せず"
       }
     },
     {
@@ -816,9 +816,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "スニーカー",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "Rockstar Games × Travis Scott AF1 Lowの買取/落札実績は検索で確認できず"
+        "note": "Rockstar Games版Travis Scott AF1 Lowの買取/成約実績は検索で確認できず(JJ7602-100と同時に調査)。値は変更せず"
       }
     },
     {
@@ -3670,9 +3670,9 @@
       "lastSeenAt": "2026-12-03T23:00:00Z",
       "category": "トレカ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "検索回数制限のため専門買取業者・成約実績を確認できず(未調査寄り)。値は変更せず"
+        "note": "ラッキーバッグの買取価格・成約実績は検索で確認できず。値は変更せず"
       }
     },
     {
@@ -3787,9 +3787,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "トレカ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-27T00:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "PRICE BASEの価格は年不明(10月時点5,400円~)で採用せず。買取価格・成約実績は確認できず"
+        "note": "検索結果は出品価格(magi.camp等)のみで買取価格・成約実績は確認できず。出品価格は不採用"
       }
     },
     {
@@ -3896,9 +3896,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "ウィスキー",
       "resaleResearch": {
-        "lastAttemptAt": "2026-12-01T00:00:00Z",
+        "lastAttemptAt": "2026-12-04T00:00:00Z",
         "status": "not_found",
-        "note": "白州NV 700mlのuridoki査定は7,000〜27,000円と幅が大きく(2026-09:18,600/2026-10:9,700)、「2026」商品との同一性が不明なため未採用"
+        "note": "オークファンは出品/掲載価格のみで落札確認不可、「2026」版との同一性も不明のため不採用"
       }
     },
     {
@@ -4178,7 +4178,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.043Z"
+          "fetchedAt": "2026-12-04T13:30:56.405Z"
         }
       },
       "profitMarginPct": {
@@ -4186,7 +4186,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.043Z"
+          "fetchedAt": "2026-12-04T13:30:56.405Z"
         }
       },
       "anaMiles": {
@@ -4313,7 +4313,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.043Z"
+          "fetchedAt": "2026-12-04T13:30:56.405Z"
         }
       },
       "profitMarginPct": {
@@ -4321,7 +4321,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-04T02:38:54.043Z"
+          "fetchedAt": "2026-12-04T13:30:56.405Z"
         }
       },
       "anaMiles": {
