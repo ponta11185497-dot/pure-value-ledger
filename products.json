@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:30:00Z",
+  "generatedAt": "2026-12-07T09:00:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.124Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.124Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.125Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.125Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "anaMiles": {
@@ -4188,7 +4188,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.125Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "profitMarginPct": {
@@ -4196,7 +4196,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.125Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "anaMiles": {
@@ -4323,7 +4323,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.125Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "profitMarginPct": {
@@ -4331,7 +4331,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T04:51:01.125Z"
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
         }
       },
       "anaMiles": {
@@ -4405,6 +4405,275 @@
         "status": "found",
         "note": "uridoki査定事例の最高額70,000円(2026-04-01、箱付美品)。やや古い。成約価格は未確認"
       }
+    },
+    {
+      "id": "buyback-pokopia-expansion-pass-switch2",
+      "name": "ぽこ あ ポケモン + エキスパンションパス(Nintendo Switch 2)",
+      "model": null,
+      "jan": "4521329458366",
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 13380,
+        "source": {
+          "siteName": "ポケモンセンターオンライン",
+          "url": "https://www.pokemoncenter-online.com/4521329458366.html",
+          "fetchedAt": "2026-12-07T09:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": 8320,
+        "source": {
+          "siteName": "ネットオフ ゲーム買取価格一覧",
+          "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
+          "fetchedAt": "2026-12-07T09:00:00Z"
+        }
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": 832,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(既定手数料率10%を仮定)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": -5892,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "profitMarginPct": {
+        "value": -44,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "anaMiles": {
+        "value": 200,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": 3,
+        "source": {
+          "siteName": "ポケモンセンターオンライン",
+          "url": "https://www.pokemoncenter-online.com/4521329458366.html",
+          "fetchedAt": "2026-12-07T09:00:00Z"
+        }
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://www.pokemoncenter-online.com/4521329458366.html",
+      "status": "販売中",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "field": "purchasePrice",
+          "value": 13380,
+          "source": {
+            "siteName": "ポケモンセンターオンライン",
+            "url": "https://www.pokemoncenter-online.com/4521329458366.html",
+            "fetchedAt": "2026-12-07T09:00:00Z"
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "field": "buybackPrice",
+          "value": 8320,
+          "source": {
+            "siteName": "ネットオフ ゲーム買取価格一覧",
+            "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
+            "fetchedAt": "2026-12-07T09:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-07T09:00:00Z",
+      "lastSeenAt": "2026-12-07T09:00:00Z",
+      "category": "その他",
+      "discoverySource": "buyback-first",
+      "note": "買取価格が仕入れ価格を下回る(逆ざや)。キャンペーン適用後の買取価格。VISA可否は未確認。"
+    },
+    {
+      "id": "buyback-pokemon-30th-celebration-box",
+      "name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION(M6a)未開封BOX",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 18800,
+        "source": {
+          "siteName": "カードラッシュ(2026-12-07検索結果で在庫73表示。ページ直接取得は403)",
+          "url": "https://www.cardrush-pokemon.jp/product/84897",
+          "fetchedAt": "2026-12-07T09:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": 17700,
+        "source": {
+          "siteName": "PRICE BASE(第三者集計の相場目安)",
+          "url": "https://price-base.com/useful/pokacabox-kaitorilist",
+          "fetchedAt": "2026-12-07T09:00:00Z"
+        },
+        "confidence": "estimated"
+      },
+      "platformFee": {
+        "value": 1770,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(既定手数料率10%を仮定)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": -2870,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "profitMarginPct": {
+        "value": -15.3,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "anaMiles": {
+        "value": 282,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-07T10:41:09.087Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://www.cardrush-pokemon.jp/product/84897",
+      "status": "販売中",
+      "priceHistory": [
+        {
+          "date": "2026-12-07",
+          "field": "purchasePrice",
+          "value": 18800,
+          "source": {
+            "siteName": "カードラッシュ(2026-12-07検索結果で在庫73表示。ページ直接取得は403)",
+            "url": "https://www.cardrush-pokemon.jp/product/84897",
+            "fetchedAt": "2026-12-07T09:00:00Z"
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "field": "estimatedResalePrice",
+          "value": 17700,
+          "source": {
+            "siteName": "PRICE BASE(第三者集計の相場目安)",
+            "url": "https://price-base.com/useful/pokacabox-kaitorilist",
+            "fetchedAt": "2026-12-07T09:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-07T09:00:00Z",
+      "lastSeenAt": "2026-12-07T09:00:00Z",
+      "category": "トレカ",
+      "discoverySource": "buyback-first",
+      "note": "確定買取価格は未確認(相場目安のみ)。相場目安が販売価格を下回る。"
     }
   ]
 }
