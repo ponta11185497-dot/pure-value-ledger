@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.749Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.749Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.749Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.749Z"
         }
       },
       "anaMiles": {
@@ -2342,9 +2342,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "status": "not_found",
+        "lastAttemptAt": "2026-12-08T00:00:00Z",
+        "note": "買取価格・成約実績を確認できず(高く売れるドットコムに掲載はあるが価格表示なし)。p-bandai.jpは海外IPから取得不可のためstatus再確認は省略。"
       }
     },
     {
@@ -2778,9 +2778,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "status": "not_found",
+        "lastAttemptAt": "2026-12-08T00:00:00Z",
+        "note": "買取価格・成約実績を確認できず。ヤフオク落札48,910円の記録があるが同一商品(再生産版/未開封)か不明のため不採用。p-bandai.jpは海外IPから取得不可のためstatus再確認は省略。"
       }
     },
     {
@@ -4188,7 +4188,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "profitMarginPct": {
@@ -4196,7 +4196,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "anaMiles": {
@@ -4323,7 +4323,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "profitMarginPct": {
@@ -4331,7 +4331,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "anaMiles": {
@@ -4457,7 +4457,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "profitMarginPct": {
@@ -4465,7 +4465,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "anaMiles": {
@@ -4540,7 +4540,12 @@
       "lastSeenAt": "2026-12-07T09:00:00Z",
       "category": "その他",
       "discoverySource": "buyback-first",
-      "note": "買取価格が仕入れ価格を下回る(逆ざや)。キャンペーン適用後の買取価格。VISA可否は未確認。"
+      "note": "買取価格が仕入れ価格を下回る(逆ざや)。キャンペーン適用後の買取価格。VISA可否は未確認。",
+      "resaleResearch": {
+        "status": "not_found",
+        "lastAttemptAt": "2026-12-08T00:00:00Z",
+        "note": "JAN検索で買取価格・成約実績を確認できず。ネットオフ買取8,320円(2026-12-07)は既存値のまま。Switch2版エキスパンションパスの成約実績は見つからず。"
+      }
     },
     {
       "id": "buyback-pokemon-30th-celebration-box",
@@ -4594,7 +4599,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "profitMarginPct": {
@@ -4602,7 +4607,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-07T10:41:09.087Z"
+          "fetchedAt": "2026-12-08T11:34:14.750Z"
         }
       },
       "anaMiles": {
@@ -4673,7 +4678,12 @@
       "lastSeenAt": "2026-12-07T09:00:00Z",
       "category": "トレカ",
       "discoverySource": "buyback-first",
-      "note": "確定買取価格は未確認(相場目安のみ)。相場目安が販売価格を下回る。"
+      "note": "確定買取価格は未確認(相場目安のみ)。相場目安が販売価格を下回る。",
+      "resaleResearch": {
+        "status": "not_found",
+        "lastAttemptAt": "2026-12-08T00:00:00Z",
+        "note": "買取価格の具体値は検索結果から確認できず(カードラッシュは販売価格18,800円のみ、magi.campは出品価格のみで成約ではない)。既存の推定値は変更なし。"
+      }
     }
   ]
 }
