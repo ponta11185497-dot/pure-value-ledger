@@ -518,5 +518,15 @@
     "collectMethod": "ai-webfetch",
     "status": "candidate",
     "role": "discovery"
+  },
+  {
+    "id": "cand-phileweb-hobby",
+    "type": "url",
+    "value": "https://www.phileweb.com/news/hobby/",
+    "note": "ホビー系ニュース(ヨドバシ抽選等の報道)",
+    "addedAt": "2026-12-10",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
   }
 ]

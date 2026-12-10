@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:00:00Z",
+  "generatedAt": "2026-12-10T12:30:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "anaMiles": {
@@ -836,8 +836,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 2640,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -868,8 +872,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 39,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -919,10 +927,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 2640,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T07:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -945,8 +963,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 6050,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -977,8 +999,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 90,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -1028,10 +1054,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 6050,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T07:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -1163,8 +1199,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 2420,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -1195,8 +1235,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 36,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -1246,10 +1290,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 2420,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T07:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -1381,8 +1435,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 9790,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -1413,8 +1471,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 146,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -1464,10 +1526,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 9790,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T07:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -2035,8 +2107,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 2640,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -2067,8 +2143,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 39,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -2118,10 +2198,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 2640,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T06:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -2253,8 +2343,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 3850,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -2285,8 +2379,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 57,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -2336,10 +2434,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 3850,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T06:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "status": "not_found",
@@ -2362,8 +2470,12 @@
         }
       },
       "purchasePrice": {
-        "value": null,
-        "source": null
+        "value": 7150,
+        "source": {
+          "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
       },
       "buybackPrice": {
         "value": null,
@@ -2394,8 +2506,12 @@
         "source": null
       },
       "anaMiles": {
-        "value": null,
-        "source": null
+        "value": 107,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
+        }
       },
       "reservationStart": {
         "value": null,
@@ -2445,10 +2561,20 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "purchasePrice",
+          "value": 7150,
+          "source": {
+            "siteName": "プレバン予約速報(gunpla.blog・第三者まとめ、税込表示)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T06:00:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -4188,7 +4314,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "profitMarginPct": {
@@ -4196,7 +4322,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "anaMiles": {
@@ -4323,7 +4449,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "profitMarginPct": {
@@ -4331,7 +4457,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "anaMiles": {
@@ -4457,7 +4583,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "profitMarginPct": {
@@ -4465,7 +4591,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "anaMiles": {
@@ -4599,7 +4725,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "profitMarginPct": {
@@ -4607,7 +4733,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-09T13:51:15.365Z"
+          "fetchedAt": "2026-12-10T11:45:48.475Z"
         }
       },
       "anaMiles": {
@@ -4684,6 +4810,220 @@
         "lastAttemptAt": "2026-12-08T00:00:00Z",
         "note": "買取価格の具体値は検索結果から確認できず(カードラッシュは販売価格18,800円のみ、magi.campは出品価格のみで成約ではない)。既存の推定値は変更なし。"
       }
+    },
+    {
+      "id": "1kuji-toloveru-darkness-resale",
+      "name": "一番くじ To LOVEる-とらぶる-ダークネス(再販売)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": "2026-12-08T11:00:00+09:00",
+        "source": {
+          "siteName": "一番くじONLINE(1kuji.com)",
+          "url": "https://1kuji.com/",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
+      },
+      "applicationDeadline": {
+        "value": "2026-12-22T23:59:00+09:00",
+        "source": {
+          "siteName": "一番くじONLINE(1kuji.com)",
+          "url": "https://1kuji.com/",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://1kuji.com/",
+      "status": "予約受付中",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "field": "reservationStart",
+          "value": "2026-12-08T11:00:00+09:00",
+          "source": {
+            "siteName": "一番くじONLINE(1kuji.com)",
+            "url": "https://1kuji.com/",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "field": "applicationDeadline",
+          "value": "2026-12-22T23:59:00+09:00",
+          "source": {
+            "siteName": "一番くじONLINE(1kuji.com)",
+            "url": "https://1kuji.com/",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-10T12:30:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
+      "category": "おもちゃ"
+    },
+    {
+      "id": "pokemon-x-potr-pokemoncenter",
+      "name": "Pokémon × POTR(ポケモン30周年記念・公式オンラインストア抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": "2026-12-15T12:00:00+09:00",
+        "source": {
+          "siteName": "ゲームペディア(見出しのみ確認)",
+          "url": "https://premium.gamepedia.jp/hobby/archives/category/%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2",
+          "fetchedAt": "2026-12-10T12:30:00Z"
+        }
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://premium.gamepedia.jp/hobby/archives/category/%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2",
+      "status": "本日応募可能",
+      "priceHistory": [
+        {
+          "date": "2026-12-10",
+          "field": "applicationDeadline",
+          "value": "2026-12-15T12:00:00+09:00",
+          "source": {
+            "siteName": "ゲームペディア(見出しのみ確認)",
+            "url": "https://premium.gamepedia.jp/hobby/archives/category/%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2",
+            "fetchedAt": "2026-12-10T12:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-10T12:30:00Z",
+      "lastSeenAt": "2026-12-10T12:30:00Z",
+      "category": "その他"
     }
   ]
 }
