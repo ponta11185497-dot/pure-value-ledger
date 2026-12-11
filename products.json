@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "anaMiles": {
@@ -4325,7 +4325,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "profitMarginPct": {
@@ -4333,7 +4333,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "anaMiles": {
@@ -4460,7 +4460,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "profitMarginPct": {
@@ -4468,7 +4468,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "anaMiles": {
@@ -4594,7 +4594,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "profitMarginPct": {
@@ -4602,7 +4602,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "anaMiles": {
@@ -4711,11 +4711,11 @@
         "source": null
       },
       "estimatedResalePrice": {
-        "value": 19500,
+        "value": 19700,
         "source": {
           "siteName": "PRICE BASE ポケカBOX相場一覧(第三者集計・参考値)",
           "url": "https://price-base.com/useful/pokacabox-kaitorilist",
-          "fetchedAt": "2026-12-10T12:00:00Z"
+          "fetchedAt": "2026-12-11T12:00:00Z"
         },
         "confidence": "estimated"
       },
@@ -4732,19 +4732,19 @@
         "source": null
       },
       "estimatedNetProfit": {
-        "value": -1070,
+        "value": -870,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "profitMarginPct": {
-        "value": -5.7,
+        "value": -4.6,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-11T16:00:37.598Z"
+          "fetchedAt": "2026-12-11T17:17:10.432Z"
         }
       },
       "anaMiles": {
@@ -4819,13 +4819,23 @@
             "url": "https://price-base.com/useful/pokacabox-kaitorilist",
             "fetchedAt": "2026-12-10T12:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-11",
+          "field": "estimatedResalePrice",
+          "value": 19700,
+          "source": {
+            "siteName": "PRICE BASE ポケカBOX相場一覧(第三者集計・参考値)",
+            "url": "https://price-base.com/useful/pokacabox-kaitorilist",
+            "fetchedAt": "2026-12-11T12:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-12-07T09:00:00Z",
       "lastSeenAt": "2026-12-07T09:00:00Z",
       "category": "トレカ",
       "discoverySource": "buyback-first",
-      "note": "確定買取価格は未確認。相場目安(PRICE BASE 19,500円/トレカマップ約15,960円)。公式定価7,200円(ポケセン抽選・終了済み)。",
+      "note": "確定買取価格は未確認。相場目安(PRICE BASE 19,700円/トレカマップ約16,150円・2026-12-11時点)。公式定価7,200円(ポケセン抽選・終了済み)。",
       "resaleResearch": {
         "status": "not_found",
         "lastAttemptAt": "2026-12-08T00:00:00Z",
