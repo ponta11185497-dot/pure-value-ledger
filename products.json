@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:30:00Z",
+  "generatedAt": "2026-12-14T12:00:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "anaMiles": {
@@ -4325,7 +4325,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "profitMarginPct": {
@@ -4333,7 +4333,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "anaMiles": {
@@ -4460,7 +4460,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "profitMarginPct": {
@@ -4468,7 +4468,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "anaMiles": {
@@ -4594,7 +4594,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "profitMarginPct": {
@@ -4602,7 +4602,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "anaMiles": {
@@ -4736,7 +4736,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "profitMarginPct": {
@@ -4744,7 +4744,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-13T15:10:07.914Z"
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
         }
       },
       "anaMiles": {
@@ -5065,6 +5065,354 @@
         "status": "not_found",
         "note": "成約・買取価格を検索で確認できず。公式ページ未取得のためstatusは据え置き。"
       }
+    },
+    {
+      "id": "ito-yokado-hibiki-21-2026-12",
+      "name": "サントリーウイスキー 響21年 700mL(イトーヨーカドーネット通販 抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "category": "ウイスキー",
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 67100,
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": 660,
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 1006,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": "2026-12-13T11:59:00+09:00",
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "winnerAnnounceDate": {
+        "value": "2026-12-18",
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+      "status": "受付終了",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "field": "purchasePrice",
+          "value": 67100,
+          "source": {
+            "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+            "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+            "fetchedAt": "2026-12-14T12:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-14T12:00:00Z",
+      "lastSeenAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "ito-yokado-yamazaki-18-2026-12",
+      "name": "サントリーウイスキー 山崎18年 700mL(イトーヨーカドーネット通販 抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "category": "ウイスキー",
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 67100,
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": 660,
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 1006,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": "2026-12-13T11:59:00+09:00",
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "winnerAnnounceDate": {
+        "value": "2026-12-18",
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+      "status": "受付終了",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "field": "purchasePrice",
+          "value": 67100,
+          "source": {
+            "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+            "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+            "fetchedAt": "2026-12-14T12:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-14T12:00:00Z",
+      "lastSeenAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "ito-yokado-hakushu-18-2026-12",
+      "name": "サントリーウイスキー 白州18年 700mL(イトーヨーカドーネット通販 抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "category": "ウイスキー",
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 67100,
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": 660,
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 1006,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-14T11:13:24.327Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": "2026-12-13T11:59:00+09:00",
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "winnerAnnounceDate": {
+        "value": "2026-12-18",
+        "source": {
+          "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+      "status": "受付終了",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "field": "purchasePrice",
+          "value": 67100,
+          "source": {
+            "siteName": "グルメWatch(イトーヨーカドー抽選記事・検索結果要約)",
+            "url": "https://gourmet.watch.impress.co.jp/docs/news/2163278.html",
+            "fetchedAt": "2026-12-14T12:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-14T12:00:00Z",
+      "lastSeenAt": "2026-12-14T12:00:00Z"
     }
   ]
 }
