@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "anaMiles": {
@@ -4325,7 +4325,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "profitMarginPct": {
@@ -4333,7 +4333,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "anaMiles": {
@@ -4460,7 +4460,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "profitMarginPct": {
@@ -4468,7 +4468,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "anaMiles": {
@@ -4594,7 +4594,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "profitMarginPct": {
@@ -4602,7 +4602,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "anaMiles": {
@@ -4736,7 +4736,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "profitMarginPct": {
@@ -4744,7 +4744,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T11:13:24.327Z"
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
         }
       },
       "anaMiles": {
@@ -5413,6 +5413,147 @@
       ],
       "firstSeenAt": "2026-12-14T12:00:00Z",
       "lastSeenAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "buyback-pokemon-legends-za-switch2-mdimension",
+      "name": "Pokémon LEGENDS Z-A Nintendo Switch 2 Edition + M次元ラッシュ",
+      "model": "4902370554953",
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 11128,
+        "source": {
+          "siteName": "ポケモンセンターオンライン",
+          "url": "https://www.pokemoncenter-online.com/4902370554953.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": 7150,
+        "source": {
+          "siteName": "ネットオフ ゲーム買取価格一覧",
+          "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": 715,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(既定手数料率10%を仮定)",
+          "url": null,
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
+        }
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": -4693,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
+        }
+      },
+      "profitMarginPct": {
+        "value": -42.2,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
+        }
+      },
+      "anaMiles": {
+        "value": 166,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-14T16:31:07.766Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": 3,
+        "source": {
+          "siteName": "ポケモンセンターオンライン",
+          "url": "https://www.pokemoncenter-online.com/4902370554953.html",
+          "fetchedAt": "2026-12-14T12:00:00Z"
+        }
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://www.pokemoncenter-online.com/4902370554953.html",
+      "status": "販売中",
+      "priceHistory": [
+        {
+          "date": "2026-12-14",
+          "field": "purchasePrice",
+          "value": 11128,
+          "source": {
+            "siteName": "ポケモンセンターオンライン",
+            "url": "https://www.pokemoncenter-online.com/4902370554953.html",
+            "fetchedAt": "2026-12-14T12:00:00Z"
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "field": "buybackPrice",
+          "value": 7150,
+          "source": {
+            "siteName": "ネットオフ ゲーム買取価格一覧",
+            "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
+            "fetchedAt": "2026-12-14T12:00:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-14T12:00:00Z",
+      "lastSeenAt": "2026-12-14T12:00:00Z",
+      "category": "その他",
+      "discoverySource": "buyback-first",
+      "note": "買取価格が仕入れ価格を下回る(逆ざや)。ネットオフ買取はキャンペーン適用後価格。商品コード4902370554953(JAN表記なし)。VISA可否・在庫数はページ上で未確認。",
+      "resaleResearch": {
+        "status": "checked",
+        "lastAttemptAt": "2026-12-14T12:00:00Z",
+        "note": "他候補(インフェルノX/MEGAドリームex等)は現行の購入ページと在庫を確認できず未追加。"
+      }
     }
   ]
 }
