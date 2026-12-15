@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
@@ -954,9 +954,9 @@
       "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-12-11T00:00:00Z",
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
         "status": "not_found",
-        "note": "p-bandai.jpは地域リダイレクトのためWebFetch省略。ネットオフ等で同商品の買取ページは見つからず(別商品のみ)。"
+        "note": "ネットオフ等で同一商品の買取価格・成約実績を確認できず(類似品のみ)。p-bandai.jpはstatus再確認断念"
       }
     },
     {
@@ -1454,8 +1454,12 @@
         }
       },
       "buybackPrice": {
-        "value": null,
-        "source": null
+        "value": 7777,
+        "source": {
+          "siteName": "ネットオフ(もえたく) MG フルアーマー・ユニコーン(レッドカラーVer.) 未開封",
+          "url": "https://www.netoff.co.jp/moetaku/detail/57358",
+          "fetchedAt": "2026-12-15T00:00:00Z"
+        }
       },
       "recentSoldPrice": {
         "value": null,
@@ -1466,20 +1470,32 @@
         "source": null
       },
       "platformFee": {
-        "value": null,
-        "source": null
+        "value": 778,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(既定手数料率10%を仮定)",
+          "url": null,
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
+        }
       },
       "shippingFee": {
         "value": null,
         "source": null
       },
       "estimatedNetProfit": {
-        "value": null,
-        "source": null
+        "value": -2791,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
+        }
       },
       "profitMarginPct": {
-        "value": null,
-        "source": null
+        "value": -28.5,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
+        }
       },
       "anaMiles": {
         "value": 146,
@@ -1547,15 +1563,25 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-12-10T12:30:00Z"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "field": "buybackPrice",
+          "value": 7777,
+          "source": {
+            "siteName": "ネットオフ(もえたく) MG フルアーマー・ユニコーン(レッドカラーVer.) 未開封",
+            "url": "https://www.netoff.co.jp/moetaku/detail/57358",
+            "fetchedAt": "2026-12-15T00:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
       "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-12-11T00:00:00Z",
-        "status": "not_found",
-        "note": "p-bandai.jpはWebFetch省略。ネットオフにプレバン別版(レッドカラーVer.)等はあるが同一商品の買取ページは未確認のため採用せず。"
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "found",
+        "note": "ネットオフ買取(未開封7,777円/開封7,070円、JAN 4543112909206)を確認。再販品と同一商品名として照合。p-bandai.jpはstatus再確認断念"
       }
     },
     {
@@ -1662,9 +1688,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等で同一商品の買取価格・成約実績を確認できず(類似品のみ)。p-bandai.jpはstatus再確認断念"
       }
     },
     {
@@ -1880,9 +1906,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等で同一商品の買取価格・成約実績を確認できず(類似品のみ)。p-bandai.jpはstatus再確認断念"
       }
     },
     {
@@ -1904,8 +1930,12 @@
         "source": null
       },
       "buybackPrice": {
-        "value": null,
-        "source": null
+        "value": 3289,
+        "source": {
+          "siteName": "ネットオフ(もえたく) PG UNLEASHED RX-78-2 クリアカラーボディ 未開封",
+          "url": "https://www.netoff.co.jp/moetaku/detail/82845",
+          "fetchedAt": "2026-12-15T00:00:00Z"
+        }
       },
       "recentSoldPrice": {
         "value": null,
@@ -1983,15 +2013,25 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-15",
+          "field": "buybackPrice",
+          "value": 3289,
+          "source": {
+            "siteName": "ネットオフ(もえたく) PG UNLEASHED RX-78-2 クリアカラーボディ 未開封",
+            "url": "https://www.netoff.co.jp/moetaku/detail/82845",
+            "fetchedAt": "2026-12-15T00:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "found",
+        "note": "ネットオフ買取(未開封3,289円/開封2,990円)を確認。JAN未確認のため商品名一致で照合。p-bandai.jpは地域選択ページのためstatus再確認は断念"
       }
     },
     {
@@ -3133,9 +3173,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等で同一商品の買取価格・成約実績を確認できず(類似品のみ)。p-bandai.jpはstatus再確認断念"
       }
     },
     {
@@ -4325,7 +4365,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -4333,7 +4373,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
@@ -4460,7 +4500,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -4468,7 +4508,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
@@ -4594,7 +4634,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -4602,7 +4642,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
@@ -4736,7 +4776,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -4744,7 +4784,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
@@ -5180,7 +5220,12 @@
         }
       ],
       "firstSeenAt": "2026-12-14T12:00:00Z",
-      "lastSeenAt": "2026-12-14T12:00:00Z"
+      "lastSeenAt": "2026-12-14T12:00:00Z",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "not_found",
+        "note": "専門買取業者の確定買取価格・成約実績は未確認。査定比較サイトuridokiに最高査定額の記録(価格幅大・個別査定で買取確定価格ではない)があるのみで、buyback/recentSoldには採用せず。抽選は受付終了"
+      }
     },
     {
       "id": "ito-yokado-yamazaki-18-2026-12",
@@ -5296,7 +5341,12 @@
         }
       ],
       "firstSeenAt": "2026-12-14T12:00:00Z",
-      "lastSeenAt": "2026-12-14T12:00:00Z"
+      "lastSeenAt": "2026-12-14T12:00:00Z",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "not_found",
+        "note": "専門買取業者の確定買取価格・成約実績は未確認。査定比較サイトuridokiに最高査定額の記録(価格幅大・個別査定で買取確定価格ではない)があるのみで、buyback/recentSoldには採用せず。抽選は受付終了"
+      }
     },
     {
       "id": "ito-yokado-hakushu-18-2026-12",
@@ -5412,7 +5462,12 @@
         }
       ],
       "firstSeenAt": "2026-12-14T12:00:00Z",
-      "lastSeenAt": "2026-12-14T12:00:00Z"
+      "lastSeenAt": "2026-12-14T12:00:00Z",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-15T00:00:00Z",
+        "status": "not_found",
+        "note": "専門買取業者の確定買取価格・成約実績は未確認。査定比較サイトuridokiに最高査定額の記録(価格幅大・個別査定で買取確定価格ではない)があるのみで、buyback/recentSoldには採用せず。抽選は受付終了"
+      }
     },
     {
       "id": "buyback-pokemon-legends-za-switch2-mdimension",
@@ -5465,7 +5520,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "profitMarginPct": {
@@ -5473,7 +5528,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-14T16:31:07.766Z"
+          "fetchedAt": "2026-12-15T19:59:17.519Z"
         }
       },
       "anaMiles": {
