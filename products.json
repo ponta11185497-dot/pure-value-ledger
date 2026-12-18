@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.547Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.547Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -1486,7 +1486,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -1494,7 +1494,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -1797,9 +1797,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ検索でHGミーティアユニットの買取価格は確認できず。p-bandai.jpは取得不可のためstatus再確認は断念。"
       }
     },
     {
@@ -2138,9 +2138,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ検索でHG版の買取価格は確認できず(ROBOT魂等の別商品のみ)。p-bandai.jpは取得不可のためstatus再確認は断念。"
       }
     },
     {
@@ -2737,9 +2737,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ検索でMG AGE-1 2号機の買取価格は確認できず(AGE-2等の別商品のみ不採用)。p-bandai.jpは取得不可のためstatus再確認は断念。"
       }
     },
     {
@@ -4383,7 +4383,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -4391,7 +4391,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -4518,7 +4518,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -4526,7 +4526,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -4652,7 +4652,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -4660,7 +4660,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -4798,7 +4798,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -4806,7 +4806,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -5618,7 +5618,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "profitMarginPct": {
@@ -5626,7 +5626,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-17T07:52:55.548Z"
+          "fetchedAt": "2026-12-18T06:08:04.090Z"
         }
       },
       "anaMiles": {
@@ -5852,7 +5852,12 @@
       ],
       "firstSeenAt": "2026-12-17T13:00:00Z",
       "lastSeenAt": "2026-12-17T13:00:00Z",
-      "category": "おもちゃ"
+      "category": "おもちゃ",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "買取価格・成約実績は検索で確認できず(未発売品。検索結果の価格履歴/フリマ相場は出典・同一性が不確実なため不採用)。公式URLは記事ページで再確認は省略。"
+      }
     },
     {
       "id": "tamashii-metalbuild-kyrios-2nd-lottery",
@@ -5998,7 +6003,12 @@
       ],
       "firstSeenAt": "2026-12-17T13:00:00Z",
       "lastSeenAt": "2026-12-17T13:00:00Z",
-      "category": "おもちゃ"
+      "category": "おもちゃ",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "キュリオスの買取価格・メルカリ売却済み実績は検索で確認できず(他機体の買取情報のみ)。値は変更せず。"
+      }
     },
     {
       "id": "famima-nikka-taketsuru-essentials-2026-lottery",
@@ -6114,7 +6124,12 @@
       ],
       "firstSeenAt": "2026-12-17T13:00:00Z",
       "lastSeenAt": "2026-12-17T13:00:00Z",
-      "category": "ウィスキー"
+      "category": "ウィスキー",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "『エッセンシャルズ』を明記した買取価格は確認できず(竹鶴ピュアモルト通常品のuridoki査定のみで別商品のため不採用)。"
+      }
     },
     {
       "id": "famima-nikka-the-limited-lottery",
@@ -6230,7 +6245,12 @@
       ],
       "firstSeenAt": "2026-12-17T13:00:00Z",
       "lastSeenAt": "2026-12-17T13:00:00Z",
-      "category": "ウィスキー"
+      "category": "ウィスキー",
+      "resaleResearch": {
+        "lastAttemptAt": "2026-12-18T00:00:00Z",
+        "status": "not_found",
+        "note": "ザ・ニッカ リミテッドの具体的な買取価格は検索で確認できず(2025版ページも金額記載なし)。"
+      }
     }
   ]
 }
