@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:00:00Z",
+  "generatedAt": "2026-12-21T03:30:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.740Z"
+          "fetchedAt": "2026-12-21T02:53:25.149Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.740Z"
+          "fetchedAt": "2026-12-21T02:53:25.149Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.740Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.740Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -1486,7 +1486,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.740Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -1494,7 +1494,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.740Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -2218,11 +2218,11 @@
         "source": null
       },
       "shipDate": {
-        "value": "2026-12",
+        "value": "2027-02",
         "source": {
           "siteName": "ガンプラ情報局(プレミアムバンダイ)",
           "url": "https://gunpla.blog/pbandai",
-          "fetchedAt": "2026-11-26T06:00:00Z"
+          "fetchedAt": "2026-12-21T03:30:00Z"
         }
       },
       "purchasableQty": {
@@ -2262,7 +2262,7 @@
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-12-10T12:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -2337,11 +2337,11 @@
         "source": null
       },
       "shipDate": {
-        "value": "2026-12",
+        "value": "2027-02",
         "source": {
           "siteName": "ガンプラ情報局(プレミアムバンダイ)",
           "url": "https://gunpla.blog/pbandai",
-          "fetchedAt": "2026-11-26T06:00:00Z"
+          "fetchedAt": "2026-12-21T03:30:00Z"
         }
       },
       "purchasableQty": {
@@ -2371,7 +2371,7 @@
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T06:00:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-26T12:00:00Z",
@@ -2454,11 +2454,11 @@
         "source": null
       },
       "shipDate": {
-        "value": "2026-12",
+        "value": "2027-02",
         "source": {
           "siteName": "ガンプラ情報局(プレミアムバンダイ)",
           "url": "https://gunpla.blog/pbandai",
-          "fetchedAt": "2026-11-26T06:00:00Z"
+          "fetchedAt": "2026-12-21T03:30:00Z"
         }
       },
       "purchasableQty": {
@@ -2498,7 +2498,7 @@
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-12-10T12:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "status": "not_found",
@@ -2918,11 +2918,11 @@
         "source": null
       },
       "shipDate": {
-        "value": "2026-12",
+        "value": "2027-02",
         "source": {
           "siteName": "ガンプラ情報局(プレミアムバンダイ)",
           "url": "https://gunpla.blog/pbandai",
-          "fetchedAt": "2026-11-26T06:00:00Z"
+          "fetchedAt": "2026-12-21T03:30:00Z"
         }
       },
       "purchasableQty": {
@@ -2952,7 +2952,7 @@
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T06:00:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
         "lastAttemptAt": "2026-12-11T00:00:00Z",
@@ -3848,7 +3848,7 @@
         "source": null
       },
       "officialUrl": "https://nyuka-now.com/archives/2459",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -4267,12 +4267,20 @@
         "source": null
       },
       "reservationStart": {
-        "value": null,
-        "source": null
+        "value": "2026-12-18T10:00:00+09:00",
+        "source": {
+          "siteName": "ONE PIECEカードゲーム公式ショップ(事前抽選のお知らせ)",
+          "url": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/news/important/20261217.html",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
       },
       "applicationDeadline": {
-        "value": null,
-        "source": null
+        "value": "2026-12-22T23:59:00+09:00",
+        "source": {
+          "siteName": "ONE PIECEカードゲーム公式ショップ(事前抽選のお知らせ)",
+          "url": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/news/important/20261217.html",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
       },
       "winnerAnnounceDate": {
         "value": null,
@@ -4287,8 +4295,12 @@
         "source": null
       },
       "purchasableQty": {
-        "value": null,
-        "source": null
+        "value": 1,
+        "source": {
+          "siteName": "ONE PIECEカードゲーム公式ショップ(事前抽選のお知らせ)",
+          "url": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/news/important/20261217.html",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
       },
       "visaPayment": {
         "value": null,
@@ -4299,7 +4311,7 @@
         "source": null
       },
       "officialUrl": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/",
-      "status": "予約受付中",
+      "status": "本日応募可能",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -4323,7 +4335,7 @@
         }
       ],
       "firstSeenAt": "2026-11-26T09:00:00Z",
-      "lastSeenAt": "2026-11-26T09:00:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "トレカ",
       "resaleResearch": {
         "lastAttemptAt": "2026-11-27T00:00:00Z",
@@ -4383,7 +4395,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -4391,7 +4403,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -4518,7 +4530,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -4526,7 +4538,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -4652,7 +4664,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -4660,7 +4672,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -4798,7 +4810,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -4806,7 +4818,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -4866,7 +4878,7 @@
         "source": null
       },
       "officialUrl": "https://www.cardrush-pokemon.jp/product/84897",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-12-07",
@@ -5628,7 +5640,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "profitMarginPct": {
@@ -5636,7 +5648,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-20T07:17:14.741Z"
+          "fetchedAt": "2026-12-21T02:53:25.150Z"
         }
       },
       "anaMiles": {
@@ -5817,7 +5829,7 @@
         "source": null
       },
       "officialUrl": "https://premium.gamepedia.jp/hobby/archives/315583",
-      "status": "本日応募可能",
+      "status": "本日締切",
       "priceHistory": [
         {
           "date": "2026-12-17",
@@ -6261,6 +6273,630 @@
         "status": "not_found",
         "note": "ザ・ニッカ リミテッドの具体的な買取価格は検索で確認できず(2025版ページも金額記載なし)。"
       }
+    },
+    {
+      "id": "pbandai-1000262301",
+      "name": "プレミアムバンダイ SDガンダム BB戦士 天零頑駄無 復刻輝羅鋼Ver.",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": 2750,
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": "2027-02",
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://p-bandai.jp/item/item-1000262301/",
+      "status": "予約受付中",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "field": "definitivePrice",
+          "value": 2750,
+          "source": {
+            "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-21T03:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-21T03:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
+      "category": "おもちゃ"
+    },
+    {
+      "id": "pbandai-1000262297",
+      "name": "プレミアムバンダイ HG 1/144 ガンダムプルトーネブラック",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": 2640,
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": "2027-02",
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://p-bandai.jp/item/item-1000262297/",
+      "status": "予約受付中",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "field": "definitivePrice",
+          "value": 2640,
+          "source": {
+            "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-21T03:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-21T03:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
+      "category": "おもちゃ"
+    },
+    {
+      "id": "pbandai-1000262287",
+      "name": "プレミアムバンダイ HG 1/144 Dガンダムファースト【再販】",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": 2530,
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": "2027-02",
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://p-bandai.jp/item/item-1000262287/",
+      "status": "再販",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "field": "definitivePrice",
+          "value": 2530,
+          "source": {
+            "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-21T03:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-21T03:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
+      "category": "おもちゃ"
+    },
+    {
+      "id": "pbandai-1000262284",
+      "name": "プレミアムバンダイ HG 1/144 ギャンシュトローム(ヒルダ・ハーケン専用機)【再販】",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": 3190,
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": "2027-02",
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://p-bandai.jp/item/item-1000262284/",
+      "status": "再販",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "field": "definitivePrice",
+          "value": 3190,
+          "source": {
+            "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-21T03:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-21T03:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
+      "category": "おもちゃ"
+    },
+    {
+      "id": "pbandai-1000262283",
+      "name": "プレミアムバンダイ HG 1/144 ゲルググメナース【再販】",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": 3190,
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": "2027-02",
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://p-bandai.jp/item/item-1000262283/",
+      "status": "再販",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "field": "definitivePrice",
+          "value": 3190,
+          "source": {
+            "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-21T03:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-21T03:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
+      "category": "おもちゃ"
+    },
+    {
+      "id": "pbandai-1000262282",
+      "name": "プレミアムバンダイ HG 1/144 ブラックナイトスコードルドラ リデラード機&ダニエル機&リュー機 セット【再販】",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": 8910,
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasePrice": {
+        "value": null,
+        "source": null
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": null,
+        "source": null
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": "2027-02",
+        "source": {
+          "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+          "url": "https://gunpla.blog/pbandai",
+          "fetchedAt": "2026-12-21T03:30:00Z"
+        }
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://p-bandai.jp/item/item-1000262282/",
+      "status": "再販",
+      "priceHistory": [
+        {
+          "date": "2026-12-21",
+          "field": "definitivePrice",
+          "value": 8910,
+          "source": {
+            "siteName": "ガンプラ情報局(プレミアムバンダイ)",
+            "url": "https://gunpla.blog/pbandai",
+            "fetchedAt": "2026-12-21T03:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-21T03:30:00Z",
+      "lastSeenAt": "2026-12-21T03:30:00Z",
+      "category": "おもちゃ"
     }
   ]
 }

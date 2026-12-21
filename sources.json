@@ -528,5 +528,15 @@
     "collectMethod": "ai-webfetch",
     "status": "candidate",
     "role": "discovery"
+  },
+  {
+    "id": "s-cand-35284970",
+    "type": "url",
+    "value": "https://dorasuta.membercard.jp/lottery",
+    "note": "ドラゴンスター通販 抽選一覧",
+    "addedAt": "2026-12-21",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
   }
 ]
