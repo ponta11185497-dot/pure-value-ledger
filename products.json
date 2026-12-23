@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.790Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.790Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -1496,7 +1496,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
@@ -1504,7 +1504,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -4405,7 +4405,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
@@ -4413,7 +4413,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -4540,7 +4540,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
@@ -4548,7 +4548,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -4642,11 +4642,11 @@
         }
       },
       "buybackPrice": {
-        "value": 8320,
+        "value": 8960,
         "source": {
           "siteName": "ネットオフ ゲーム買取価格一覧",
           "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
-          "fetchedAt": "2026-12-07T09:00:00Z"
+          "fetchedAt": "2026-12-23T09:00:00Z"
         }
       },
       "recentSoldPrice": {
@@ -4670,19 +4670,19 @@
         "source": null
       },
       "estimatedNetProfit": {
-        "value": -5892,
+        "value": -5252,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
-        "value": -44,
+        "value": -39.3,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -4751,10 +4751,20 @@
             "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
             "fetchedAt": "2026-12-07T09:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-23",
+          "field": "buybackPrice",
+          "value": 8960,
+          "source": {
+            "siteName": "ネットオフ ゲーム買取価格一覧",
+            "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
+            "fetchedAt": "2026-12-23T09:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-12-07T09:00:00Z",
-      "lastSeenAt": "2026-12-07T09:00:00Z",
+      "lastSeenAt": "2026-12-23T09:00:00Z",
       "category": "その他",
       "discoverySource": "buyback-first",
       "note": "買取価格が仕入れ価格を下回る(逆ざや)。キャンペーン適用後の買取価格。VISA可否は未確認。",
@@ -4820,7 +4830,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
@@ -4828,7 +4838,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -5618,11 +5628,11 @@
         }
       },
       "buybackPrice": {
-        "value": 7150,
+        "value": 7700,
         "source": {
           "siteName": "ネットオフ ゲーム買取価格一覧",
           "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
-          "fetchedAt": "2026-12-14T12:00:00Z"
+          "fetchedAt": "2026-12-23T09:00:00Z"
         }
       },
       "recentSoldPrice": {
@@ -5646,19 +5656,19 @@
         "source": null
       },
       "estimatedNetProfit": {
-        "value": -4693,
+        "value": -4143,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "profitMarginPct": {
-        "value": -42.2,
+        "value": -37.2,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-22T08:08:09.791Z"
+          "fetchedAt": "2026-12-23T07:59:30.449Z"
         }
       },
       "anaMiles": {
@@ -5727,10 +5737,20 @@
             "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
             "fetchedAt": "2026-12-14T12:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-23",
+          "field": "buybackPrice",
+          "value": 7700,
+          "source": {
+            "siteName": "ネットオフ ゲーム買取価格一覧",
+            "url": "https://www.netoff.co.jp/sellcont/nid/PurchaseList/cid/5001/",
+            "fetchedAt": "2026-12-23T09:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-12-14T12:00:00Z",
-      "lastSeenAt": "2026-12-14T12:00:00Z",
+      "lastSeenAt": "2026-12-23T09:00:00Z",
       "category": "その他",
       "discoverySource": "buyback-first",
       "note": "買取価格が仕入れ価格を下回る(逆ざや)。ネットオフ買取はキャンペーン適用後価格。商品コード4902370554953(JAN表記なし)。VISA可否・在庫数はページ上で未確認。",
