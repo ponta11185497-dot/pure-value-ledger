@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:30:00Z",
+  "generatedAt": "2026-12-24T04:30:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -1496,7 +1496,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -1504,7 +1504,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -4321,7 +4321,7 @@
         "source": null
       },
       "officialUrl": "https://bandainamco-am.co.jp/official_shop/onepiece-cardgame/",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-11-26",
@@ -4405,7 +4405,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -4413,7 +4413,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -4540,7 +4540,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -4548,7 +4548,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -4674,7 +4674,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -4682,7 +4682,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -4830,7 +4830,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -4838,7 +4838,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -5109,7 +5109,7 @@
         "source": null
       },
       "officialUrl": "https://1kuji.com/",
-      "status": "予約受付中",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-12-10",
@@ -5660,7 +5660,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "profitMarginPct": {
@@ -5668,7 +5668,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-23T07:59:30.449Z"
+          "fetchedAt": "2026-12-24T03:53:44.392Z"
         }
       },
       "anaMiles": {
@@ -5859,7 +5859,7 @@
         "source": null
       },
       "officialUrl": "https://premium.gamepedia.jp/hobby/archives/315583",
-      "status": "本日締切",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-12-17",
@@ -6161,7 +6161,7 @@
         "source": null
       },
       "officialUrl": "https://norifune.com/liqueur/whisky/lottery-whisky",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-12-17",
@@ -6282,7 +6282,7 @@
         "source": null
       },
       "officialUrl": "https://norifune.com/liqueur/whisky/lottery-whisky",
-      "status": "本日応募可能",
+      "status": "受付終了",
       "priceHistory": [
         {
           "date": "2026-12-17",
