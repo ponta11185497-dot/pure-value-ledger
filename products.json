@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -1091,9 +1091,9 @@
       "lastSeenAt": "2026-12-17T13:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-25T00:00:00Z",
+        "status": "not_found",
+        "note": "p-bandai.jpはWebFetch省略。買取業者検索でPremium Bandai版の買取価格は確認できず(ネットオフの類似別商品のみ)。status据え置き"
       }
     },
     {
@@ -1327,9 +1327,9 @@
       "lastSeenAt": "2026-12-17T13:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-25T00:00:00Z",
+        "status": "not_found",
+        "note": "p-bandai.jpはWebFetch省略。買取業者検索でPremium Bandai版の買取価格は確認できず(ネットオフの類似別商品のみ)。status据え置き"
       }
     },
     {
@@ -1496,7 +1496,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -1504,7 +1504,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -4143,8 +4143,13 @@
         "source": null
       },
       "estimatedResalePrice": {
-        "value": null,
-        "source": null
+        "value": 6500,
+        "source": {
+          "siteName": "PRICE BASE(フリマ取引相場の第三者集計・2026-12-14時点・発売直後。買取/成約の確定値ではない)",
+          "url": "https://price-base.com/useful/reachthegod-box-market",
+          "fetchedAt": "2026-12-25T00:00:00Z"
+        },
+        "confidence": "estimated"
       },
       "platformFee": {
         "value": null,
@@ -4210,15 +4215,25 @@
             "url": "https://torecamap.co.jp/column/dbfwfb12/",
             "fetchedAt": "2026-11-26T09:00:00Z"
           }
+        },
+        {
+          "field": "estimatedResalePrice",
+          "value": 6500,
+          "recordedAt": "2026-12-25T00:00:00Z",
+          "source": {
+            "siteName": "PRICE BASE(フリマ取引相場の第三者集計・2026-12-14時点・発売直後。買取/成約の確定値ではない)",
+            "url": "https://price-base.com/useful/reachthegod-box-market",
+            "fetchedAt": "2026-12-25T00:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T09:00:00Z",
       "lastSeenAt": "2026-11-26T09:00:00Z",
       "category": "トレカ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-27T00:00:00Z",
+        "lastAttemptAt": "2026-12-25T00:00:00Z",
         "status": "not_found",
-        "note": "発売前(2026-12-12予定)。買取/成約実績なし。同シリーズ初動相場の確認済み値も得られず推定値は設定せず"
+        "note": "専門買取業者の買取価格・成約実績は確認できず。PRICE BASEの最新取引相場6,500円(2026-12-14)を estimated として採用"
       }
     },
     {
@@ -4248,11 +4263,11 @@
         "source": null
       },
       "estimatedResalePrice": {
-        "value": 8200,
+        "value": 7000,
         "source": {
-          "siteName": "PRICE BASE(取引相場を集計した第三者サイト・2026-11時点)",
-          "url": "https://price-base.com/useful/?p=314114",
-          "fetchedAt": "2026-11-27T00:00:00Z"
+          "siteName": "PRICE BASE(フリマ取引相場の第三者集計・2026-12時点。買取/成約の確定値ではない)",
+          "url": "https://price-base.com/useful/kaminoshihai-box-market",
+          "fetchedAt": "2026-12-25T00:00:00Z"
         },
         "confidence": "estimated"
       },
@@ -4342,15 +4357,25 @@
             "url": "https://price-base.com/useful/?p=314114",
             "fetchedAt": "2026-11-27T00:00:00Z"
           }
+        },
+        {
+          "field": "estimatedResalePrice",
+          "value": 7000,
+          "recordedAt": "2026-12-25T00:00:00Z",
+          "source": {
+            "siteName": "PRICE BASE(フリマ取引相場の第三者集計・2026-12時点。買取/成約の確定値ではない)",
+            "url": "https://price-base.com/useful/kaminoshihai-box-market",
+            "fetchedAt": "2026-12-25T00:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T09:00:00Z",
       "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "トレカ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-27T00:00:00Z",
+        "lastAttemptAt": "2026-12-25T00:00:00Z",
         "status": "not_found",
-        "note": "専門買取業者の買取価格・成約実績は確認できず。PRICE BASEの最新取引相場8,200円(2026-11)を第三者集計のためestimatedで記録"
+        "note": "専門買取業者の買取価格・成約実績は確認できず。PRICE BASE最新取引相場を8,200円(11月)から7,000円(12月)に更新(estimated)"
       }
     },
     {
@@ -4405,7 +4430,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -4413,7 +4438,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -4540,7 +4565,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -4548,7 +4573,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -4674,7 +4699,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -4682,7 +4707,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -4830,7 +4855,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -4838,7 +4863,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
@@ -5660,7 +5685,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "profitMarginPct": {
@@ -5668,7 +5693,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-24T07:59:49.957Z"
+          "fetchedAt": "2026-12-25T07:19:18.216Z"
         }
       },
       "anaMiles": {
