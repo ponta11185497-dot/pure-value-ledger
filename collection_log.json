@@ -1,33 +1,33 @@
 {
-  "lastRunAt": "2026-12-24T04:30:00Z",
+  "lastRunAt": "2026-12-28T04:00:00.000Z",
   "entries": [
     {
       "sourceId": "seed-1",
       "siteName": "ポケモンセンターオンライン",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "取得成功。抽選は12/1-12/7の30周年記念品のみ(終了済み)。現在受付中なし"
+      "failedCount": 1,
+      "errorDetail": "WebFetchが待機室(wr.pokemoncenter-online.com)へ302リダイレクトされ内容未取得。WebSearchでも12/28時点で受付中の抽選なし(12/1-7分は終了)"
     },
     {
       "sourceId": "seed-2",
       "siteName": "プレミアムバンダイ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功だが海外向けランディングのみで商品情報なし"
+      "errorDetail": "トップは海外向け地域選択ページのみ。商品情報なし"
     },
     {
       "sourceId": "seed-3",
       "siteName": "サントリー ウイスキー",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
@@ -38,7 +38,7 @@
       "sourceId": "seed-4",
       "siteName": "ロレックス正規店一覧",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
@@ -49,150 +49,150 @@
       "sourceId": "seed-5",
       "siteName": "マイニンテンドーストア",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。抽選・予約情報なし"
+      "errorDetail": "抽選・予約の具体商品記載なし(Loading表示が多く未描画の可能性)"
     },
     {
       "sourceId": "seed-6",
       "siteName": "Nike SNKRS",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。SNKRS抽選の具体的情報なし(ナイキ エイペックスは価格・日時不明)"
+      "errorDetail": "Nike Apex 1/1 日本先行発売の記載のみ。価格・抽選情報なし"
     },
     {
       "sourceId": "seed-7",
       "siteName": "一番くじONLINE",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。価格記載なし。既存の To LOVEる再販は締切(12/22)経過のため受付終了に更新"
+      "errorDetail": "発売予定一覧のみ。価格・抽選/予約情報の記載なし"
     },
     {
       "sourceId": "seed-8",
       "siteName": "駿河屋トレカ公式",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "errorDetail": "WebSearchで現在受付中の抽選は確認できず(過去分のみ)"
     },
     {
       "sourceId": "seed-9",
       "siteName": "ヨドバシ公式",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "errorDetail": "WebSearchで12月の夢のお年玉箱追加抽選(12/8締切済)のみ。受付中なし"
     },
     {
       "sourceId": "s-1789677187858-96obs",
       "siteName": "https://snkrdunk.com/",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。抽選・発売予定の具体情報なし"
+      "errorDetail": "マーケットプレイス概要のみ。抽選情報なし"
     },
     {
       "sourceId": "s-1789677267738-fibq3",
       "siteName": "https://cardchusen.com/",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。約400件の店舗抽選一覧だが価格・当選発表日がページ上になく、個別商品特定不可のため登録せず(次回深掘り対象)"
+      "errorDetail": "多数の店舗抽選が掲載されるが価格・当選発表日が記載されず、個体識別可能な商品として確定できないため登録見送り(次回深掘り対象)"
     },
     {
       "sourceId": "s-1789677315270-u9m1b",
       "siteName": "https://premium.gamepedia.jp/hobby/archives/category/%E6%8A%BD%E9%81%B8%E8%B2%A9%E5%A3%B2",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。ガンプラ福袋記事を確認: ガンダムベース福袋は店頭受取の事前抽選でオンライン完結が確認できず登録見送り。エディオン・ヨドバシ・ビックは受付終了"
+      "errorDetail": "見出しのみで期間不明。既存登録済み商品が中心。深掘りは次回"
     },
     {
       "sourceId": "s-1789677337666-uiz37",
       "siteName": "https://nyuka-now.com/archives/category/chusen",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。まとめ記事の見出しのみで応募期間・価格なし"
+      "errorDetail": "まとめ記事見出しのみで期限・価格なし。深掘りは次回"
     },
     {
       "sourceId": "s-1790029030113-gker0",
       "siteName": "ポケモンカード公式",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。価格・日付なし"
+      "errorDetail": "新弾発売予定の記載なし(既存のハドウシーカー等のみ)"
     },
     {
       "sourceId": "s-1790029030114-6a8km",
       "siteName": "遊戯王カードゲーム公式",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "地域選択画面のみで情報なし"
+      "errorDetail": "地域選択ページのみ"
     },
     {
       "sourceId": "s-1790029030115-8t9vh",
       "siteName": "ONE PIECEカードゲーム公式ショップ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "OP-18事前抽選(全店)は既存商品。受付期間・価格の記載なし。締切(12/22)経過のため受付終了に更新"
+      "errorDetail": "OP-18事前抽選告知(2026-12-17)あり、既存アイテムで登録済み。詳細期間は未記載"
     },
     {
       "sourceId": "s-1790029030116-k2muc",
       "siteName": "ドラゴンボールカード公式ショップ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。抽選・予約情報なし"
+      "errorDetail": "抽選・予約情報の記載なし"
     },
     {
       "sourceId": "s-1790029030117-9xzfu",
       "siteName": "ヴァイスシュヴァルツ公式ストア",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
@@ -203,18 +203,18 @@
       "sourceId": "s-1790029030118-juy1e",
       "siteName": "トレチュー(ポケカ・ワンピ・遊戯王横断まとめ)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "cardchusen.comへ301リダイレクト。cardchusen.comの結果を参照"
+      "errorDetail": "cardchusen.comへ301。cardchusen.comの結果を参照"
     },
     {
       "sourceId": "s-1790029030119-5o06m",
       "siteName": "人気トレカゲットナビ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
@@ -225,205 +225,205 @@
       "sourceId": "s-1790029030120-yealj",
       "siteName": "@pokecamatomeru",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの投稿・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030121-ilmk1",
       "siteName": "@pokecayoyaku",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの一次情報・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030122-c8bvj",
       "siteName": "@PokeGetInfoMain",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの一次情報・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030123-2kdls",
       "siteName": "@pokecachan",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの一次情報・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030124-byzh8",
       "siteName": "@dbfw_cardgameJP",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの一次情報・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030125-2dieb",
       "siteName": "@wstcg",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの一次情報・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030126-98qp1",
       "siteName": "タカラトミーモール公式(トミカ限定品)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 1,
-      "errorDetail": "タイムアウト(30秒応答なし)"
+      "errorDetail": "タイムアウト(30秒無応答)を2回"
     },
     {
       "sourceId": "s-1790029030127-9o47z",
       "siteName": "プレバン予約速報(ガンプラ専門まとめ)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。受付中132件は既存pbandai商品と同系統。今回は深掘りせず"
+      "errorDetail": "受付中145件。既存登録分中心。新規個別登録は今回見送り"
     },
     {
       "sourceId": "s-1790029030128-nbze2",
       "siteName": "グッドスマイルカンパニー公式ショップ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで抽選受付の一次情報は確認できず(通常予約のみ)"
     },
     {
       "sourceId": "s-1790029030129-zlrng",
       "siteName": "カホタン(新作予約情報)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
-      "resultType": "empty_confirmed",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
-      "failedCount": 0,
-      "errorDetail": "Xアカウント。WebSearchで一次情報を探したが、現在受付中の抽選は見つからず(アカウント自体のヒットなし)"
+      "failedCount": 1,
+      "errorDetail": "Xはブロック。WebSearchで該当アカウントの一次情報・受付中抽選は確認できず"
     },
     {
       "sourceId": "s-1790029030130-iy2p4",
       "siteName": "グルメWatch(イオン等の山崎・白州・響抽選速報)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。受付中のウイスキー抽選記事なし(Amazon販売価格の記事のみ)"
+      "errorDetail": "ウイスキー関連記事見出しあり(Amazon山崎18年等)。期間・価格が一次確認できず登録見送り"
     },
     {
       "sourceId": "s-1790029030131-8rkuv",
       "siteName": "ニッカウヰスキー公式",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。抽選情報なし"
+      "errorDetail": "抽選・新発売の記載なし"
     },
     {
       "sourceId": "s-1790029030132-om2q8",
       "siteName": "ノリフネ(日本ウイスキー購入方法まとめ)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。見出しのみで受付中の抽選特定不可"
+      "errorDetail": "現在応募可能な抽選の具体記載なし"
     },
     {
       "sourceId": "s-1790029030133-sf7rn",
       "siteName": "申込可能なウイスキー抽選まとめ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。最新記事が2026.10.26のまとめのみ"
+      "errorDetail": "記事見出しのみ(2026年10-11月版)"
     },
     {
       "sourceId": "s-1790029030134-713dg",
       "siteName": "高島屋(アプリ限定抽選あり)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 1,
-      "errorDetail": "タイムアウト(2回試行、30秒応答なし)"
+      "errorDetail": "タイムアウト(30秒無応答)"
     },
     {
       "sourceId": "s-1790029030135-h1zby",
       "siteName": "Supreme公式(日本)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功だが本文にタイトルのみ"
+      "errorDetail": "ページ本文にドロップ情報なし(タイトルのみ)"
     },
     {
       "sourceId": "s-1790029030136-tgsam",
       "siteName": "Supreme等のWeb抽選応募方法・締切解説",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。表示記事は2022年のもので現行情報なし"
+      "errorDetail": "掲載記事が2022年分で古く、現在の抽選なし"
     },
     {
       "sourceId": "s-1790029030137-5w1a7",
       "siteName": "Supreme等の抽選開催を速報",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "empty_confirmed",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "取得成功。抽選の明示記事なし"
+      "errorDetail": "V.A.A.×NIKE AF1 Lowの当選者数公開(2026/12/23)等のみ。応募可能な抽選なし"
     },
     {
       "sourceId": "s-1790029030138-jfvgr",
       "siteName": "adidas公式CONFIRMEDアプリ案内ページ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T04:30:00Z",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
       "resultType": "fetch_failed",
       "fetchedCount": 0,
       "newItemCount": 0,
@@ -434,78 +434,78 @@
       "sourceId": "buyback-netoff-figure",
       "siteName": "ネットオフ(もえたく!) フィギュア買取価格一覧",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     },
     {
       "sourceId": "buyback-netoff-game",
       "siteName": "ネットオフ ゲーム買取価格一覧",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     },
     {
       "sourceId": "buyback-rakuma-kaitori",
       "siteName": "買取相場比較まとめ(複数業者横断)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     },
     {
       "sourceId": "buyback-pricebase-pokemon-box",
       "siteName": "PRICE BASE ポケモンカードBOX買取価格一覧(第三者集計)",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     },
     {
       "sourceId": "buyback-altema-pokemon-kougaku",
       "siteName": "ポケカチ ポケモンカード高額買取ランキング",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     },
     {
       "sourceId": "buyback-torecamap-box",
       "siteName": "トレカマップ ポケカBOX買取価格まとめ",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     },
     {
       "sourceId": "buyback-netoff-sneaker",
       "siteName": "ネットオフ スニーカー買取価格一覧",
       "collectMethod": "ai-webfetch",
-      "lastRunAt": "2026-12-24T03:49:53.342Z",
-      "resultType": "pending_ai",
+      "lastRunAt": "2026-12-28T04:00:00.000Z",
+      "resultType": "skipped",
       "fetchedCount": 0,
       "newItemCount": 0,
       "failedCount": 0,
-      "errorDetail": "market-research.yml の担当のため本実行では調査せず(4b)"
+      "errorDetail": "本ワークフローでは買取価格調査を行わない(market-research.yml担当)ため未取得"
     }
   ]
 }

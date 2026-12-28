@@ -538,5 +538,15 @@
     "collectMethod": "ai-webfetch",
     "status": "candidate",
     "role": "discovery"
+  },
+  {
+    "id": "s-cand-gamepedia-toreca",
+    "type": "url",
+    "value": "https://premium.gamepedia.jp/toreca/",
+    "note": "攻略大百科 トレカ抽選・予約情報まとめ(検索結果で確認)",
+    "addedAt": "2026-12-28",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
   }
 ]
