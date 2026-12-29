@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -1200,9 +1200,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -1436,9 +1436,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -1496,7 +1496,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -1504,7 +1504,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -2275,9 +2275,9 @@
       "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -2384,9 +2384,9 @@
       "lastSeenAt": "2026-12-21T03:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -2520,7 +2520,7 @@
       "id": "pbandai-1000255655",
       "name": "プレミアムバンダイ MG 1/100 ガンダムアストレア+プロトGNツインブロードブレイド",
       "model": null,
-      "jan": null,
+      "jan": "4573102672780",
       "images": [],
       "definitivePrice": {
         "value": 7150,
@@ -2539,8 +2539,12 @@
         }
       },
       "buybackPrice": {
-        "value": null,
-        "source": null
+        "value": 3278,
+        "source": {
+          "siteName": "ネットオフ(買取・未開封品・2026-12-29現在)",
+          "url": "https://www.netoff.co.jp/moetaku/detail/183702",
+          "fetchedAt": "2026-12-29T08:00:00Z"
+        }
       },
       "recentSoldPrice": {
         "value": null,
@@ -2551,20 +2555,32 @@
         "source": null
       },
       "platformFee": {
-        "value": null,
-        "source": null
+        "value": 328,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(既定手数料率10%を仮定)",
+          "url": null,
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
+        }
       },
       "shippingFee": {
         "value": null,
         "source": null
       },
       "estimatedNetProfit": {
-        "value": null,
-        "source": null
+        "value": -4200,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
+        }
       },
       "profitMarginPct": {
-        "value": null,
-        "source": null
+        "value": -58.7,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
+          "url": null,
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
+        }
       },
       "anaMiles": {
         "value": 107,
@@ -2632,15 +2648,25 @@
             "url": "https://gunpla.blog/pbandai",
             "fetchedAt": "2026-12-10T12:30:00Z"
           }
+        },
+        {
+          "date": "2026-12-29",
+          "field": "buybackPrice",
+          "value": 3278,
+          "source": {
+            "siteName": "ネットオフ(買取・未開封品・2026-12-29現在)",
+            "url": "https://www.netoff.co.jp/moetaku/detail/183702",
+            "fetchedAt": "2026-12-29T08:00:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
       "lastSeenAt": "2026-12-10T12:30:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "found",
+        "note": "ネットオフ買取ページ(JAN 4573102672780一致)で未開封3,278円を確認。成約価格は未確認。p-bandai.jpは地域リダイレクトのためstatus再確認は省略"
       }
     },
     {
@@ -2856,9 +2882,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -3074,9 +3100,9 @@
       "lastSeenAt": "2026-11-26T06:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -3292,9 +3318,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -3401,9 +3427,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -3510,9 +3536,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -3619,9 +3645,9 @@
       "lastSeenAt": "2026-11-26T07:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -3746,9 +3772,9 @@
       "lastSeenAt": "2026-12-17T13:00:00Z",
       "category": "おもちゃ",
       "resaleResearch": {
-        "lastAttemptAt": "2026-11-26T12:00:00Z",
-        "status": "fetch_failed",
-        "note": "p-bandai.jpの商品ページをWebFetchで取得できず(地域選択ページが返る)。受付状況は再確認できず、買取/成約価格も未確認。status等は変更せず"
+        "lastAttemptAt": "2026-12-29T08:00:00Z",
+        "status": "not_found",
+        "note": "ネットオフ等の買取ページ検索を実施したが、プレバン限定品と確定できる買取価格は見つからず(同名の通常版/別商品のみヒットし誤同一視を避けて未記入)。p-bandai.jpは地域リダイレクトのためstatus再確認は省略。成約価格も未確認"
       }
     },
     {
@@ -4430,7 +4456,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -4438,7 +4464,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -4565,7 +4591,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -4573,7 +4599,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -4699,7 +4725,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -4707,7 +4733,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -4855,7 +4881,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -4863,7 +4889,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
@@ -5685,7 +5711,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "profitMarginPct": {
@@ -5693,7 +5719,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-28T08:57:41.227Z"
+          "fetchedAt": "2026-12-29T07:52:34.456Z"
         }
       },
       "anaMiles": {
