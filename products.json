@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-31T04:30:00Z",
   "schemaVersion": 1,
   "items": [
     {
@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.021Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.021Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -521,8 +521,8 @@
         "value": 8800,
         "source": {
           "siteName": "ウイスキー関連ニュース(Impress Watch)",
-          "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2158765.html",
-          "fetchedAt": "2026-11-26T06:00:00Z"
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168747.html",
+          "fetchedAt": "2026-12-31T04:30:00Z"
         }
       },
       "buybackPrice": {
@@ -605,10 +605,20 @@
             "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2158765.html",
             "fetchedAt": "2026-11-26T06:00:00Z"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "field": "purchasePrice",
+          "value": 8800,
+          "source": {
+            "siteName": "ウイスキー関連ニュース(Impress Watch)",
+            "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168747.html",
+            "fetchedAt": "2026-12-31T04:30:00Z"
+          }
         }
       ],
       "firstSeenAt": "2026-11-26T06:00:00Z",
-      "lastSeenAt": "2026-11-26T06:00:00Z",
+      "lastSeenAt": "2026-12-31T04:30:00Z",
       "category": "ウィスキー",
       "resaleResearch": {
         "lastAttemptAt": "2026-12-01T00:00:00Z",
@@ -1496,7 +1506,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -1504,7 +1514,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -2571,7 +2581,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -2579,7 +2589,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -4456,7 +4466,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -4464,7 +4474,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -4591,7 +4601,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -4599,7 +4609,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -4725,7 +4735,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -4733,7 +4743,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -4881,7 +4891,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -4889,7 +4899,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -5711,7 +5721,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "profitMarginPct": {
@@ -5719,7 +5729,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2026-12-30T08:46:24.437Z"
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
         }
       },
       "anaMiles": {
@@ -7022,6 +7032,326 @@
         "status": "found",
         "note": "ネットオフで未開封品買取3,828円(開封品3,480円)を確認。キャンペーン加算価格は基準値として使用せず。p-bandai.jp はリダイレクトで本文取得不可のため status 再確認は省略。"
       }
+    },
+    {
+      "id": "suntory-yamazaki-18-amazon",
+      "name": "サントリーシングルモルトウイスキー 山崎18年 (Amazon招待制抽選・当選者価格)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 65222,
+        "source": {
+          "siteName": "ウイスキー関連ニュース(Impress Watch)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168367.html",
+          "fetchedAt": "2026-12-31T04:30:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 978,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://www.amazon.co.jp/dp/B003848UCU",
+      "status": "unknown",
+      "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "field": "purchasePrice",
+          "value": 65222,
+          "source": {
+            "siteName": "ウイスキー関連ニュース(Impress Watch)",
+            "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168367.html",
+            "fetchedAt": "2026-12-31T04:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-31T04:30:00Z",
+      "lastSeenAt": "2026-12-31T04:30:00Z",
+      "category": "ウィスキー"
+    },
+    {
+      "id": "suntory-yamazaki-2026-old-royal-set-amazon",
+      "name": "山崎 Story of the Distillery 2026 EDITION 700mL・サントリーオールド 700mL・ローヤル 660mL 3本セット (Amazon招待制抽選)",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 23804,
+        "source": {
+          "siteName": "ウイスキー関連ニュース(Impress Watch)",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168716.html",
+          "fetchedAt": "2026-12-31T04:30:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 357,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
+        }
+      },
+      "reservationStart": {
+        "value": null,
+        "source": null
+      },
+      "applicationDeadline": {
+        "value": null,
+        "source": null
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://www.amazon.co.jp/dp/B0HN6SWS7F",
+      "status": "unknown",
+      "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "field": "purchasePrice",
+          "value": 23804,
+          "source": {
+            "siteName": "ウイスキー関連ニュース(Impress Watch)",
+            "url": "https://gourmet.watch.impress.co.jp/docs/news/pickup/2168716.html",
+            "fetchedAt": "2026-12-31T04:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-31T04:30:00Z",
+      "lastSeenAt": "2026-12-31T04:30:00Z",
+      "category": "ウィスキー"
+    },
+    {
+      "id": "megatore-petitrama-dx-jujutsu-kaigyoku-gyokusetsu",
+      "name": "プチラマDX 呪術廻戦 懐玉・玉折 【限定フォトカード付き】",
+      "model": null,
+      "jan": null,
+      "images": [],
+      "definitivePrice": {
+        "value": null,
+        "source": null
+      },
+      "purchasePrice": {
+        "value": 14080,
+        "source": {
+          "siteName": "メガトレショップ-プレミアムバンダイ支店-(inside-games報道)",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192901.html",
+          "fetchedAt": "2026-12-31T04:30:00Z"
+        }
+      },
+      "buybackPrice": {
+        "value": null,
+        "source": null
+      },
+      "recentSoldPrice": {
+        "value": null,
+        "source": null
+      },
+      "estimatedResalePrice": {
+        "value": null,
+        "source": null
+      },
+      "platformFee": {
+        "value": null,
+        "source": null
+      },
+      "shippingFee": {
+        "value": null,
+        "source": null
+      },
+      "estimatedNetProfit": {
+        "value": null,
+        "source": null
+      },
+      "profitMarginPct": {
+        "value": null,
+        "source": null
+      },
+      "anaMiles": {
+        "value": 211,
+        "source": {
+          "siteName": "自動計算(computeFinancials.js)",
+          "url": null,
+          "fetchedAt": "2026-12-31T04:02:38.022Z"
+        }
+      },
+      "reservationStart": {
+        "value": "2026-12-18T13:00:00+09:00",
+        "source": {
+          "siteName": "メガトレショップ-プレミアムバンダイ支店-(inside-games報道)",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192901.html",
+          "fetchedAt": "2026-12-31T04:30:00Z"
+        }
+      },
+      "applicationDeadline": {
+        "value": "2027-01-04T23:00:00+09:00",
+        "source": {
+          "siteName": "メガトレショップ-プレミアムバンダイ支店-(inside-games報道)",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192901.html",
+          "fetchedAt": "2026-12-31T04:30:00Z"
+        }
+      },
+      "winnerAnnounceDate": {
+        "value": null,
+        "source": null
+      },
+      "paymentDate": {
+        "value": null,
+        "source": null
+      },
+      "shipDate": {
+        "value": null,
+        "source": null
+      },
+      "purchasableQty": {
+        "value": null,
+        "source": null
+      },
+      "visaPayment": {
+        "value": null,
+        "source": null
+      },
+      "homeDelivery": {
+        "value": null,
+        "source": null
+      },
+      "officialUrl": "https://www.inside-games.jp/article/2026/12/18/192901.html",
+      "status": "本日応募可能",
+      "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "field": "purchasePrice",
+          "value": 14080,
+          "source": {
+            "siteName": "メガトレショップ-プレミアムバンダイ支店-(inside-games報道)",
+            "url": "https://www.inside-games.jp/article/2026/12/18/192901.html",
+            "fetchedAt": "2026-12-31T04:30:00Z"
+          }
+        }
+      ],
+      "firstSeenAt": "2026-12-31T04:30:00Z",
+      "lastSeenAt": "2026-12-31T04:30:00Z",
+      "category": "おもちゃ"
     }
   ]
 }

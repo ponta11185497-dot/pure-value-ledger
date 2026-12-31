@@ -548,5 +548,25 @@
     "collectMethod": "ai-webfetch",
     "status": "candidate",
     "role": "discovery"
+  },
+  {
+    "id": "s-cand-20261231-0",
+    "type": "url",
+    "value": "https://torecamap.co.jp/release-schedule",
+    "note": "トレカマップ(発売スケジュール・抽選コラム。検索結果で発見)",
+    "addedAt": "2026-12-31",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
+  },
+  {
+    "id": "s-cand-20261231-1",
+    "type": "url",
+    "value": "https://www.inside-games.jp/",
+    "note": "インサイドゲームズ(メガトレショップ抽選等の報道。検索結果で発見)",
+    "addedAt": "2026-12-31",
+    "collectMethod": "ai-webfetch",
+    "status": "candidate",
+    "role": "discovery"
   }
 ]
