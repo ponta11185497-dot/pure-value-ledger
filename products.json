@@ -54,7 +54,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.332Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -62,7 +62,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.332Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -202,7 +202,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.332Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -210,7 +210,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.332Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -1506,7 +1506,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.332Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -1514,7 +1514,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.332Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -2581,7 +2581,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -2589,7 +2589,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -4466,7 +4466,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -4474,7 +4474,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -4601,7 +4601,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -4609,7 +4609,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -4735,7 +4735,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -4743,7 +4743,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -4866,11 +4866,11 @@
         "source": null
       },
       "estimatedResalePrice": {
-        "value": 16840,
+        "value": 16200,
         "source": {
-          "siteName": "トレカマップ ポケカBOX買取価格まとめ(第三者集計・シュリンクあり約16,840円・2026-12-18更新)",
+          "siteName": "トレカマップ ポケカBOX買取価格まとめ(第三者集計・シュリンクあり約16,200円・2027-01-01更新)",
           "url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-          "fetchedAt": "2026-12-19T00:00:00Z"
+          "fetchedAt": "2027-01-02T00:00:00Z"
         },
         "confidence": "estimated"
       },
@@ -4887,19 +4887,19 @@
         "source": null
       },
       "estimatedNetProfit": {
-        "value": 7870,
+        "value": 7230,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
-        "value": 109.3,
+        "value": 100.4,
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: estimatedResalePrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
@@ -5079,8 +5079,8 @@
       "note": "確定買取価格は未確認。相場目安(PRICE BASE 19,700円/トレカマップ約16,150円・2026-12-11時点)。公式定価7,200円(ポケセン抽選・終了済み)。 2026-12-17: お宝創庫抽選(税込7,200円)に purchasePrice を更新(旧18,800円は市場販売価格で履歴参照)。ホビーステーション抽選は12/17 23:59締切(購入者2BOXまで)。",
       "resaleResearch": {
         "status": "checked",
-        "lastAttemptAt": "2026-12-19T00:00:00Z",
-        "note": "トレカマップの複数店集計(シュリンクあり約16,840円/なし約13,250円)で推定値を更新。確定買取価格(単一業者の明示額)は未確認。他の買取ソース候補(ネットオフ ゲーム: ゼルダ時オカ等)は現行の購入ページ/在庫を確認できず未追加。"
+        "lastAttemptAt": "2027-01-02T00:00:00Z",
+        "note": "トレカマップ集計(シュリンクあり約16,200円/なし約13,500円、2027-01-01更新)で推定値を更新。確定買取価格(単一業者の明示額)は未確認。ネットオフ(ゲーム)のKH Collection買取7,140円はAmazon約9,583円(2026-10時点)、ゼルダ時オカ買取5,880円は楽天ブックス7,812円で、いずれも仕入れ>買取のため追加見送り。"
       }
     },
     {
@@ -5721,7 +5721,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "profitMarginPct": {
@@ -5729,7 +5729,7 @@
         "source": {
           "siteName": "自動計算(computeFinancials.js)(基準: buybackPrice)",
           "url": null,
-          "fetchedAt": "2027-01-01T08:59:21.333Z"
+          "fetchedAt": "2027-01-02T08:38:41.090Z"
         }
       },
       "anaMiles": {
